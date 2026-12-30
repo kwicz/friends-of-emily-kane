@@ -8,10 +8,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Saira+Semi+Condensed:wght@600;700&family=Yellowtail&display=swap" rel="stylesheet">
+  <script src="../js/palette.js"></script>
   <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/palette-camper.css">
   <style>
     .dg-section { padding: 3.5rem 0; border-top: 1px solid rgba(30,39,51,.12); }
     .dg-note { font-size: .95rem; color: #4a5566; max-width: 46rem; }
+    .palette-switch { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-bottom: 2rem; padding: 1rem; background: var(--c-white); box-shadow: 0 8px 20px -14px rgba(30,39,51,.5); }
+    .palette-switch .btn { padding: .5em 1em; font-size: .85rem; }
+    .palette-switch .btn[aria-pressed="true"] { background: var(--c-summit); color: var(--c-white) !important; border-color: var(--c-summit); }
     .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
     .swatch { background: #fff; padding: 8px; box-shadow: 0 8px 20px -14px rgba(30,39,51,.5); }
     .swatch__chip { height: 110px; }
@@ -51,7 +56,13 @@
     <!-- COLOR -->
     <section class="dg-section">
       <span class="label eyebrow">01 &middot; Color</span>
-      <h2 class="h2" style="color:var(--c-summit)">Palette</h2>
+      <div class="palette-switch" role="group" aria-label="Preview palette">
+        <span class="label">Preview this guide and the site in:</span>
+        <button type="button" class="btn btn--ghost" data-palette-btn="original" style="color:var(--c-summit)">Option A: Original</button>
+        <button type="button" class="btn btn--ghost" data-palette-btn="camper" style="color:var(--c-summit)">Option B: Happier Camper</button>
+        <a href="../?palette=original" data-site-link>Open site</a>
+      </div>
+      <h2 class="h2" style="color:var(--c-summit)">Palette, Option A: Original <small class="label" style="font-size:.9rem; color:var(--c-lake)">Primary</small></h2>
       <p class="dg-note">Rough ratio: 60% parchment / mist, 25% summit navy, 10% sunrise gold, 5% ember. Ember is for buttons and the occasional eyebrow only. Gold is a quiet nod to Pittsburgh's black and gold.</p>
       <div class="swatches">
         <div class="swatch"><div class="swatch__chip" style="background:var(--c-summit)"></div><div class="swatch__meta"><span class="label">Summit</span><code>#34506F</code><br>Primary navy. Bands, headlines on light. Pete #1D253C lightened.</div></div>
@@ -75,6 +86,40 @@
         <span class="pair" style="background:#fff; color:var(--c-lake); outline:1px solid #ddd">Lake on White</span>
       </div>
       <p class="dg-note" style="margin-top:1rem"><strong>Do not:</strong> white on Sunrise or Glacier, Ember on Summit for text, or any tan / light brown (Pete's #B88A57 is retired).</p>
+    </section>
+
+    <!-- COLOR OPTION B -->
+    <section class="dg-section" id="option-b">
+      <span class="label eyebrow">01b &middot; Color, secondary option</span>
+      <h2 class="h2" style="color:var(--c-summit)">Palette, Option B: Happier Camper</h2>
+      <p class="dg-note">Swatches below always show Option B, whichever preview is on. Ember does not exist here: Donate buttons go orange with navy text, and the header Donate button goes navy.</p>
+      <p class="dg-note">Palette from Happier Camper's HC1 color options. Rough ratio: 60% cream / mist, 25% navy, 10% camper orange, 5% everything else. Lemon, olive, teal, lavender and stone mostly live in illustrations.</p>
+      <div class="swatches">
+        <div class="swatch"><div class="swatch__chip" style="background:#031E42"></div><div class="swatch__meta"><span class="label">Navy</span><code>#031E42</code><br>Bands, headlines, body text. Text on orange.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#E38426"></div><div class="swatch__meta"><span class="label">Camper Orange</span><code>#E38426</code><br>Header, Donate and primary buttons, script on navy.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#0D90D9"></div><div class="swatch__meta"><span class="label">Sky Blue</span><code>#0D90D9</code><br>Water in art, large accents, focus rings. Not for small text.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#EAE078"></div><div class="swatch__meta"><span class="label">Lemon</span><code>#EAE078</code><br>Sun and highlights in art. Secondary buttons.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#848558"></div><div class="swatch__meta"><span class="label">Olive</span><code>#848558</code><br>Foreground and trees in art.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#64A7A3"></div><div class="swatch__meta"><span class="label">Teal</span><code>#64A7A3</code><br>Distant ridges, input borders.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#9A8CA2"></div><div class="swatch__meta"><span class="label">Lavender</span><code>#9A8CA2</code><br>Dusk sky and far ridges in art.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#A1A19F"></div><div class="swatch__meta"><span class="label">Stone</span><code>#A1A19F</code><br>Rock and haze in art, dividers.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#444965"></div><div class="swatch__meta"><span class="label">Slate</span><code>#444965</code><br>Eyebrows, labels and secondary text on light.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#EAF3F2; outline:1px solid #ddd"></div><div class="swatch__meta"><span class="label">Mist</span><code>#EAF3F2</code><br>Pale teal tint for section backgrounds.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#FFFFFC; outline:1px solid #ddd"></div><div class="swatch__meta"><span class="label">Cream</span><code>#FFFFFC</code><br>Default page background.</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#021631"></div><div class="swatch__meta"><span class="label">Navy Deep</span><code>#021631</code><br>Footer only.</div></div>
+      </div>
+
+      <h3 class="label" style="margin-top:2.5rem; color:#031E42">Approved text pairings (WCAG AA)</h3>
+      <div class="row" style="margin-top:1rem">
+        <span class="pair" style="background:#031E42; color:#fff">White on Navy</span>
+        <span class="pair" style="background:#031E42; color:#E38426">Orange on Navy</span>
+        <span class="pair" style="background:#031E42; color:#EAE078">Lemon on Navy</span>
+        <span class="pair" style="background:#E38426; color:#031E42">Navy on Orange</span>
+        <span class="pair" style="background:#EAE078; color:#031E42">Navy on Lemon</span>
+        <span class="pair" style="background:#64A7A3; color:#031E42">Navy on Teal</span>
+        <span class="pair" style="background:#FFFFFC; color:#444965; outline:1px solid #ddd">Slate on Cream</span>
+      </div>
+      <p class="dg-note" style="margin-top:1rem"><strong>Do not:</strong> white text on Orange, Sky Blue, Teal, Olive or Lemon; small Sky Blue text on white; Orange text on Slate; any tan or light brown.</p>
     </section>
 
     <!-- TYPE -->
@@ -152,5 +197,18 @@
   </main>
 
   <footer class="site-footer"><div class="wrap"><span class="label">Internal reference &middot; Do not link</span></div></footer>
+  <script>
+    (function () {
+      function sync() {
+        var cur = document.documentElement.getAttribute("data-palette") === "camper" ? "camper" : "original";
+        document.querySelectorAll("[data-palette-btn]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-palette-btn") === cur)); });
+        var a = document.querySelector("[data-site-link]"); if (a) a.href = "../?palette=" + cur;
+      }
+      document.querySelectorAll("[data-palette-btn]").forEach(function (b) {
+        b.addEventListener("click", function () { window.setPalette(b.getAttribute("data-palette-btn")); sync(); });
+      });
+      sync();
+    })();
+  </script>
 </body>
 </html>

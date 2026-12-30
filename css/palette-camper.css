@@ -1,0 +1,44 @@
+/*
+  Option B palette: Happier Camper (happiercamper.com HC1 color options).
+  Secondary option. Off by default; the original palette in tokens.css is primary.
+
+  Turn it on for a preview:
+    - add ?palette=camper to any page URL (remembered in this browser), or
+    - use the switch in the design guide.
+  Go back with ?palette=original.
+
+  To make it the real site palette later, add data-palette="camper" to <html>
+  in index.html (or copy these values into tokens.css).
+*/
+
+html[data-palette="camper"] {
+  --c-summit:   #031E42; /* Navy */
+  --c-summit-deep: #021631; /* Navy Deep. Footer */
+  --c-sunrise:  #E38426; /* Camper Orange. Text on it: Navy only */
+  --c-lake:     #0D90D9; /* Sky Blue. Large accents only (3.5:1 on white) */
+  --c-ember:    #E38426; /* no Ember in this palette; primary buttons use orange */
+  --c-slate:    #444965; /* Slate. Eyebrows and labels */
+  --c-pine:     #848558; /* Olive */
+  --c-glacier:  #64A7A3; /* Teal */
+  --c-lemon:    #EAE078; /* Lemon */
+  --c-stone:    #A1A19F; /* Stone */
+  --c-lavender: #9A8CA2; /* Lavender */
+  --c-mist:     #EAF3F2; /* pale teal tint */
+  --c-parchment:#FFFFFC; /* Cream */
+  --c-ink:      #031E42;
+}
+
+html[data-palette="camper"] a { color: var(--c-summit); }
+html[data-palette="camper"] .btn:focus-visible { outline-color: var(--c-lake); }
+html[data-palette="camper"] .btn--primary { background: var(--c-sunrise); color: var(--c-summit); }
+html[data-palette="camper"] .btn--gold { background: var(--c-lemon); color: var(--c-summit); }
+html[data-palette="camper"] .site-header { color: var(--c-ink); }
+html[data-palette="camper"] .site-header .btn--primary { background: var(--c-summit); color: var(--c-white); }
+html[data-palette="camper"] .wordmark .script { color: var(--c-ink); }
+html[data-palette="camper"] .poster__title {
+  background: linear-gradient(to top, rgba(3,30,66,.92) 0%, rgba(3,30,66,.7) 55%, rgba(3,30,66,0) 100%);
+}
+html[data-palette="camper"] .poster__title .script { text-shadow: 0 2px 0 rgba(3,30,66,.85), 0 0 22px rgba(3,30,66,.9); }
+html[data-palette="camper"] .eyebrow,
+html[data-palette="camper"] .card__body .label { color: var(--c-slate); }
+html[data-palette="camper"] .band--summit .eyebrow { color: var(--c-sunrise); }

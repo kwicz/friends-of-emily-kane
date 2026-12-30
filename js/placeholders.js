@@ -4,7 +4,10 @@
   Drop the real file in with the same name and the placeholder disappears.
 */
 (function () {
+  var CAMPER = { sky: "#EAF3F2", glacier: "#64A7A3", lake: "#0D90D9", summit: "#031E42", pine: "#848558", sun: "#EAE078", ember: "#E38426" };
   var P = { sky: "#EEF4F8", glacier: "#85B6C5", lake: "#2F6E9E", summit: "#34506F", pine: "#3F6B5C", sun: "#F7CD6B", ember: "#C44B20" };
+
+  if (document.documentElement.getAttribute("data-palette") === "camper") P = CAMPER;
 
   function scene(label) {
     var svg =
