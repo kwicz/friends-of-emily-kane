@@ -28,7 +28,7 @@
   --f-display: "Archivo", "Aktiv Grotesk Extended", "Helvetica Neue", Arial, sans-serif;
   --f-label:   "Saira Semi Condensed", "Industry", "Arial Narrow", sans-serif;
   --f-body:    "Newsreader", "Domaine Text", Georgia, serif;
-  --f-script:  "Yellowtail", "Brush Script MT", cursive; /* "Emily" signature only */
+  --f-script:  "Yellowtail", "Brush Script MT", cursive; /* "Emily Kane" wordmark only */
 
   /* ---------- Type: scale (multiples of body, per Pete spec) ---------- */
   --base: 1.125rem;                         /* 18px body */
