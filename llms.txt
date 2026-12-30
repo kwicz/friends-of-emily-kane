@@ -1,0 +1,19 @@
+# Emily Kane for Pittsburgh City Council
+
+> Emily Kane is a candidate for Pittsburgh City Council, District 7, in Pittsburgh, Pennsylvania. This is the official campaign website, paid for by Friends of Emily Kane.
+
+Key facts:
+- Candidate: Emily Kane
+- Office sought: Pittsburgh City Council, District 7
+- Campaign committee: Friends of Emily Kane
+- [PLACEHOLDER: one-line bio]
+- [PLACEHOLDER: three priorities, one line each]
+
+## Pages
+
+- [Home](https://kwicz.github.io/friends-of-emily-kane/): who Emily is, her priorities, how to volunteer and donate
+- [FAQ](https://kwicz.github.io/friends-of-emily-kane/#faq): common questions about Emily and the District 7 race
+
+## Voting information
+
+- [vote.pa.gov](https://www.vote.pa.gov/): official Pennsylvania site to check registration and find a polling place

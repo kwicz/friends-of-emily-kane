@@ -4,8 +4,68 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emily Kane for Pittsburgh City Council</title>
-  <meta name="description" content="Emily Kane is running for Pittsburgh City Council. [PLACEHOLDER: one-line pitch]">
-  <meta property="og:image" content="images/og-share.jpg">
+  <meta name="description" content="Emily Kane is running for Pittsburgh City Council in District 7. [PLACEHOLDER: one-line pitch]">
+  <!-- SITE URL: update canonical, og:url, JSON-LD, sitemap.xml, robots.txt and llms.txt when the real domain is set -->
+  <link rel="canonical" href="https://kwicz.github.io/friends-of-emily-kane/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Friends of Emily Kane">
+  <meta property="og:title" content="Emily Kane for Pittsburgh City Council, District 7">
+  <meta property="og:description" content="Emily Kane is running for Pittsburgh City Council in District 7. [PLACEHOLDER: one-line pitch]">
+  <meta property="og:url" content="https://kwicz.github.io/friends-of-emily-kane/">
+  <meta property="og:image" content="https://kwicz.github.io/friends-of-emily-kane/images/og-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="js/analytics.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kwicz.github.io/friends-of-emily-kane/#website",
+        "url": "https://kwicz.github.io/friends-of-emily-kane/",
+        "name": "Emily Kane for Pittsburgh City Council",
+        "publisher": { "@id": "https://kwicz.github.io/friends-of-emily-kane/#committee" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kwicz.github.io/friends-of-emily-kane/#emily",
+        "name": "Emily Kane",
+        "description": "Candidate for Pittsburgh City Council, District 7.",
+        "jobTitle": "Candidate for Pittsburgh City Council, District 7",
+        "homeLocation": { "@type": "Place", "name": "Pittsburgh, Pennsylvania" },
+        "url": "https://kwicz.github.io/friends-of-emily-kane/",
+        "sameAs": []
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://kwicz.github.io/friends-of-emily-kane/#committee",
+        "name": "Friends of Emily Kane",
+        "description": "The campaign committee supporting Emily Kane for Pittsburgh City Council, District 7.",
+        "url": "https://kwicz.github.io/friends-of-emily-kane/",
+        "areaServed": { "@type": "AdministrativeArea", "name": "Pittsburgh City Council District 7, Pittsburgh, PA" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kwicz.github.io/friends-of-emily-kane/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Who is Emily Kane?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Emily Kane is a candidate for Pittsburgh City Council in District 7. [PLACEHOLDER: one or two sentences of bio.]" } },
+          { "@type": "Question", "name": "What office is Emily Kane running for?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Emily Kane is running for the District 7 seat on Pittsburgh City Council." } },
+          { "@type": "Question", "name": "What are Emily Kane's priorities?",
+            "acceptedAnswer": { "@type": "Answer", "text": "[PLACEHOLDER: list the three priorities in one sentence each.]" } },
+          { "@type": "Question", "name": "When is the election?",
+            "acceptedAnswer": { "@type": "Answer", "text": "[VERIFY] The Pennsylvania municipal primary is May 18, 2027, and the general election is November 2, 2027." } },
+          { "@type": "Question", "name": "How do I check my voter registration or find my polling place?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Check your registration and polling place at vote.pa.gov, the Pennsylvania Department of State's official voting site." } },
+          { "@type": "Question", "name": "How can I volunteer or donate?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sign up on this site to volunteer for door knocking, phone banks and yard signs. Donations are accepted online. [PLACEHOLDER: link ActBlue.]" } }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Saira+Semi+Condensed:wght@600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -22,7 +82,8 @@
         <a class="label" href="#meet">Meet Emily</a>
         <a class="label" href="#priorities">Priorities</a>
         <a class="label" href="#join">Get Involved</a>
-        <a class="btn btn--primary" href="#donate">Donate</a>
+        <a class="label" href="#faq">FAQ</a>
+        <a class="btn btn--primary" href="#donate" data-track="donate" data-location="header">Donate</a>
       </nav>
     </div>
   </header>
@@ -42,7 +103,7 @@
         <div class="hero__cta">
           <p class="intro">[PLACEHOLDER] Our neighborhoods deserve the same care we give our greatest public places.</p>
           <div class="actions">
-            <a class="btn btn--primary" href="#donate">Chip in</a>
+            <a class="btn btn--primary" href="#donate" data-track="donate" data-location="hero">Chip in</a>
             <a class="btn btn--ghost" href="#join" style="color:var(--c-summit)">Volunteer</a>
           </div>
         </div>
@@ -94,7 +155,7 @@
           <span class="label eyebrow">Get Involved</span>
           <h2 class="h2">Join the trail crew.</h2>
           <p>[PLACEHOLDER] Doors, phones, yard signs, and coffee. Sign up and we'll find the right spot for you.</p>
-          <form class="signup" onsubmit="event.preventDefault()">
+          <form class="signup" data-track="volunteer" onsubmit="event.preventDefault()">
             <label class="sr-only" for="name" hidden>Name</label>
             <input id="name" type="text" placeholder="Name" autocomplete="name">
             <label class="sr-only" for="email" hidden>Email</label>
@@ -115,11 +176,30 @@
         <h2 class="h2">Every trail starts with one step.</h2>
         <p>[PLACEHOLDER] Short ask. Link the buttons to ActBlue once the account is set up.</p>
         <div style="display:flex; gap:.75rem; justify-content:center; flex-wrap:wrap; margin-top:1.5rem">
-          <a class="btn btn--gold" href="#">$10</a>
-          <a class="btn btn--gold" href="#">$25</a>
-          <a class="btn btn--gold" href="#">$50</a>
-          <a class="btn btn--primary" href="#">Other amount</a>
+          <a class="btn btn--gold" href="#" data-track="donate" data-amount="10" data-location="donate">$10</a>
+          <a class="btn btn--gold" href="#" data-track="donate" data-amount="25" data-location="donate">$25</a>
+          <a class="btn btn--gold" href="#" data-track="donate" data-amount="50" data-location="donate">$50</a>
+          <a class="btn btn--primary" href="#" data-track="donate" data-amount="other" data-location="donate">Other amount</a>
         </div>
+      </div>
+    </section>
+    <!-- FAQ: keep in sync with the FAQPage JSON-LD in <head>. Answer engines quote this section. -->
+    <section id="faq" class="band--mist">
+      <div class="wrap faq">
+        <span class="label eyebrow">FAQ</span>
+        <h2 class="h2">Questions about Emily and the race</h2>
+        <details open><summary><h3>Who is Emily Kane?</h3></summary>
+          <p>Emily Kane is a candidate for Pittsburgh City Council in District 7. [PLACEHOLDER: one or two sentences of bio.]</p></details>
+        <details><summary><h3>What office is Emily Kane running for?</h3></summary>
+          <p>Emily Kane is running for the District 7 seat on Pittsburgh City Council.</p></details>
+        <details><summary><h3>What are Emily Kane's priorities?</h3></summary>
+          <p>[PLACEHOLDER: list the three priorities in one sentence each.]</p></details>
+        <details><summary><h3>When is the election?</h3></summary>
+          <p>[VERIFY] The Pennsylvania municipal primary is May 18, 2027, and the general election is November 2, 2027.</p></details>
+        <details><summary><h3>How do I check my voter registration or find my polling place?</h3></summary>
+          <p>Check your registration and polling place at <a href="https://www.vote.pa.gov/">vote.pa.gov</a>, the Pennsylvania Department of State's official voting site.</p></details>
+        <details><summary><h3>How can I volunteer or donate?</h3></summary>
+          <p><a href="#join">Sign up</a> to volunteer for door knocking, phone banks and yard signs. <a href="#donate">Donations</a> are accepted online. [PLACEHOLDER: link ActBlue.]</p></details>
       </div>
     </section>
   </main>
